@@ -3,14 +3,15 @@
 ## MVP(Minimum Viable Product)
 ## 1. Live Application
    - Host on Heroku Container Registry with Docker
-## 2. Character Page
-   - Users who are not logged in are taken to login page with option to sign up/login
-   - Users who are logged in are taken to their character select page. Character select page allows a user to add a new character or use a previously made character.
 
-## 3. User Account Creation/Login. Demo/Guest Login
+## 2. User Account Creation/Login. Demo/Guest Login
    - Users can create new account
    - Users can sign into their account
    - Logged in users can use the full functionality of the app
+
+## 3. Character Page
+   - Users who are not logged in are taken to login page with option to sign up/login
+   - Users who are logged in are taken to their character select page. Character select page allows a user to add a new character or use a previously made character.
 
 ## 4. Spells on Characters
    - Logged in users can create a new character and immediately add the character's known spells to their list.
