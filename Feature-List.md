@@ -22,10 +22,12 @@
    - When the user is playing a game of D&D they can use the app to track which spell slots they've used and which spell slots they have available.
    - Users have the option of returning the full amount of spell slots or partial spell slots to their characters after preforming in game actions (like a long/short rest, arcane recovery, etc.)
 
-## 6. Connecting With a Party
+## 6. Spell Browser
+   - Page to view all the available 5th Edition spells, view descriptions, images and other information.
+   - Users can use this page to search spells with autocomplete functionality.
+
+## 7. Connecting With a Party
    - If a user is playing with another player who also uses the app, they can add each other in the app as a 'party'
    - If both players have added each other to a party, they can each view the other player's characters, known spells, and spell slots.
    
-## 7. Spell Browser
-   - Page to view all the available 5th Edition spells, view descriptions, images and other information.
-   - Users can use this page to search spells with autocomplete functionality.
+
